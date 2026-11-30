@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 Hello World! I'm AstroNiko, an undergraduate astronomy student passionate about astronomical outreach.
 
 ✍️ Currently, I’m working in EDA as a coordinator and monitor.🔭 I’m in an exoplanet research group focused on chemical analysis and photometric characterization.
-- I’m learning Python 🐍 focused on astronomical data reduction and processing. I’m just starting to learn Julia as well.
+- I’m learning Python 🐍 focused on astronomical data reduction and processing.
