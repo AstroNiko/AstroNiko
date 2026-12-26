@@ -14,7 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Hello World! I'm AstroNiko, an undergraduate astronomy student passionate about astronomical outreach.
+Hello World! I'm AstroNiko, a astronomy master student passionate about exoplanets and stellar activity.
 
-✍️ Currently, I’m working in EDA as a coordinator and monitor.🔭 I’m in an exoplanet research group focused on chemical analysis and photometric characterization.
+✍️ Currently, I’m working in EDA as a coordinator and monitor.🔭 I’m in an exoplanet research group focused on chemical analysis and photometric characterization TUPÄC.
 - I’m learning Python 🐍 focused on astronomical data reduction and processing.
+- I love learning new tools to make my workflow more efficient
